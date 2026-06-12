@@ -3,8 +3,6 @@ const urlReservas = "http://localhost:3000/reservas";
 
 let quartoSelecionado = null;
 
-// =================== TROCA DE TELAS ===================
-
 function mostrar(pagina){
 
     document.getElementById("quartos").style.display = "none";
@@ -22,8 +20,6 @@ function mostrar(pagina){
         carregarReservas();
     }
 }
-
-// =================== QUARTOS ===================
 
 async function carregarQuartos(){
 
@@ -77,8 +73,6 @@ async function carregarQuartos(){
     }
 }
 
-// =================== CADASTRAR QUARTO ===================
-
 document
 .getElementById("formQuarto")
 .addEventListener("submit", async (e)=>{
@@ -127,7 +121,6 @@ document
 
 });
 
-// =================== EXCLUIR QUARTO ===================
 
 async function excluirQuarto(id){
 
@@ -161,8 +154,6 @@ async function excluirQuarto(id){
 
 }
 
-// =================== VER RESERVAS ===================
-
 async function verReservas(id){
 
     quartoSelecionado = id;
@@ -171,8 +162,6 @@ async function verReservas(id){
 
     await carregarReservas();
 }
-
-// =================== RESERVAS ===================
 
 async function carregarReservas(){
 
@@ -280,7 +269,6 @@ async function carregarReservas(){
     }
 }
 
-// =================== CADASTRAR RESERVA ===================
 
 document
 .getElementById("formReserva")
@@ -338,8 +326,6 @@ document
     }
 
 });
-
-// =================== EXCLUIR RESERVA ===================
 
 async function excluirReserva(id){
 
