@@ -47,10 +47,7 @@ node server.js
 
  Estrutura
 
-/api → Backend
-
-/web → Frontend
-
-/docs → Exportação do Insomnia
-
-/wireframes → Imagens de referência
+api - Backend
+web -Frontend
+docs - Exportação do Insomnia
+wireframes - Imagens de referência
