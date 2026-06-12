@@ -359,6 +359,4 @@ async function excluirReserva(id){
 
 }
 
-// =================== INICIAR ===================
-
 mostrar("quartos");
