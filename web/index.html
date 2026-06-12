@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hotel Reservas</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="container">
+
+    <aside>
+
+        <h2>HOTEL RESERVAS</h2>
+
+        <button onclick="mostrar('quartos')">
+            Quartos
+        </button>
+
+        <button onclick="mostrar('cadastroQuarto')">
+            Novo Quarto
+        </button>
+
+        <button onclick="mostrar('reservas')">
+            Reservas
+        </button>
+
+        <button onclick="mostrar('cadastroReserva')">
+            Nova Reserva
+        </button>
+
+    </aside>
+
+    <main>
+
+        <!-- QUARTOS -->
+
+        <section id="quartos">
+
+            <div class="topo">
+
+                <h1>Quartos Cadastrados</h1>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Número</th>
+                        <th>Tipo</th>
+                        <th>Ações</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="listaQuartos"></tbody>
+
+            </table>
+
+        </section>
+
+        <!-- CADASTRO QUARTO -->
+
+        <section
+        id="cadastroQuarto"
+        class="oculto">
+
+            <div class="box">
+
+                <h2>Cadastrar Quarto</h2>
+
+                <form id="formQuarto">
+
+                    <input
+                    type="text"
+                    id="numero"
+                    placeholder="Número">
+
+                    <input
+                    type="text"
+                    id="tipo"
+                    placeholder="Tipo">
+
+                    <button type="submit">
+                        Cadastrar
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- RESERVAS -->
+
+        <section
+        id="reservas"
+        class="oculto">
+
+            <h1>Reservas</h1>
+
+            <div id="infoQuarto"></div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>ID</th>
+                        <th>Hóspede</th>
+                        <th>Entrada</th>
+                        <th>Saída</th>
+                        <th>Quarto</th>
+                        <th>Ações</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="listaReservas"></tbody>
+
+            </table>
+
+        </section>
+
+        <!-- CADASTRO RESERVA -->
+
+        <section
+        id="cadastroReserva"
+        class="oculto">
+
+            <div class="box">
+
+                <h2>Cadastrar Reserva</h2>
+
+                <form id="formReserva">
+
+                    <input
+                    type="text"
+                    id="hospede"
+                    placeholder="Hóspede">
+
+                    <input
+                    type="date"
+                    id="entrada">
+
+                    <input
+                    type="date"
+                    id="saida">
+
+                    <input
+                    type="number"
+                    id="quartoId"
+                    placeholder="ID do quarto">
+
+                    <button type="submit">
+                        Cadastrar Reserva
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>>
