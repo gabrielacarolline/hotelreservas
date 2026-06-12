@@ -13,8 +13,7 @@ Tecnologias Utilizadas
 * MySQL/MariaDB
 
 
-Visual Studio Code
-
+Para fazer o código: Visual Studio Code
 
 
 Banco de Dados
@@ -47,7 +46,10 @@ node server.js
 
  Estrutura
 
-api - Backend
+api - Backend      
+
 web -Frontend
+
 docs - Exportação do Insomnia
+
 wireframes - Imagens de referência
